@@ -14,7 +14,7 @@
 * เพิ่ม Dot ด้วยการ touch/press ที่ DotView
 * เขียน Wiki ในหน้า Lab03 ของแต่ละคน เพื่ออธิบายสิ่งที่ได้เรียนรู้และลงมือทำทั้งจาก workshop และ การบ้าน
 
-##การตรวจงาน
+## การตรวจงาน
 
 ```
 $dryrun https://github.com/<yourname>/course-android-kmitl -p /lab/lab03/SimpleMyDot
