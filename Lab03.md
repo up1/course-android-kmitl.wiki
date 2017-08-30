@@ -5,6 +5,7 @@
 * View => Widget and View container
 * Custom View
 * Workshop `My Dot App`
+* ส่งภายในวันที่ 31 สิงหาคม
 
 ## รายละเอียดของการบ้าน
 
