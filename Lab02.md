@@ -1,4 +1,4 @@
-## รายละเอียด Lab วันที่ 3
+## รายละเอียด Lab วันที่ 2
 * Android Application
 * Activity
 * Layout and Layout 
