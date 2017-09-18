@@ -11,7 +11,7 @@
   * ในหน้า MainActivity จะมี ViewGroup ของ containerFragment และปุ่มเท่านั้น ViewGroup อื่นๆให้สร้างเป็น Fragment
 * สามารถ EditDot โดยใช้ Fragment (กดแช่แล้วไปหน้า Edit)> EditDotFragment
   * Long click ที่ Dot เปิดหน้าแก้ไข  > แก้ไขสี ขนาด และ XY ได้
-  * ทำการซ่อนปุ่มหรือจัดการกับการแสดงปุ่ม RandomDot และ ClearDot ตอนเปิดหน้า EditDot ด้วย
+  * ทำการซ่อนปุ่มหรือจัดการการ click ปุ่ม RandomDot และ ClearDot ตอนเปิดหน้า EditDot ด้วย ตามสะดวก(ซ่อน หรือ disable การกด)
 
 ## รายละเอียดของการบ้าน (เพิ่มเติม) สำหรับคนที่ยังไม่ทำ จะได้คะแนนครึ่งหนึ่งจากสัปดาห์ที่แล้ว
 * การแก้ไขสีและขนาดของ Dot
