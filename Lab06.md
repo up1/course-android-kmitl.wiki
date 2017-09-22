@@ -6,6 +6,7 @@
 
 # รายละเอียดของการบ้าน
 * สร้าง Github repository ของแต่ละกลุ่ม
+* ลงทะเบียนที่ https://goo.gl/forms/mn5cipftl9uPGFhf2
 * จัดทำเอกสารการออกแบบตามรูปแบบต่อไปนี้ลงใน Wiki ของ Project
 * ทำ Test script สำหรับนำไปทำ Usability test ลงใน Wiki ของ Project
 * นำไปทดสอบกับคนจริงๆอย่างน้อย 3 คน และบันทึกวีดีโอขณะทำการทดสอบ
