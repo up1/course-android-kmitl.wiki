@@ -9,7 +9,7 @@
 * ลงทะเบียนที่ https://goo.gl/forms/mn5cipftl9uPGFhf2
 * ทำ Test script สำหรับนำไปทำ Usability test ลงใน Wiki ของ Project
 * จัดทำเอกสารการออกแบบตามรูปแบบต่อไปนี้ลงใน Wiki ของ Project
-![](https://github.com/up1/course-android-kmitl/blob/master/slide/day06/Flow.png)
+![https://github.com/up1/course-android-kmitl/blob/master/slide/day06/Flow.png](https://github.com/up1/course-android-kmitl/blob/master/slide/day06/Flow.png)
 * นำไปทดสอบกับคนจริงๆอย่างน้อย 3 คน และบันทึกวีดีโอขณะทำการทดสอบ
 * สรุป Feedback ที่ได้จากการทดสอบลงใน Wiki
 * สร้าง Application ตามที่ออกแบบและทดสอบ
