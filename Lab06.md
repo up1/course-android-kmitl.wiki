@@ -5,7 +5,7 @@
 * User experince
 
 # รายละเอียดของการบ้าน
-* ส่งวันที่ 6 ก.ย. 2560 ก่อน 9:00
+* ส่งวันที่ 6 ต.ค. 2560 ก่อน 9:00
 * สร้าง Github repository ของแต่ละกลุ่ม
 * ลงทะเบียนที่ https://goo.gl/forms/mn5cipftl9uPGFhf2
 * ทำ Test script สำหรับนำไปทำ Usability test ลงใน Wiki ของ Project
