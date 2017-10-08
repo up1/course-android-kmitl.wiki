@@ -1,4 +1,4 @@
-## รายละเอียด Lab วันที่ 6
+## รายละเอียด Lab วันที่ 7
 * Retrofit
 * OKHttp
 * Glide
