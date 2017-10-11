@@ -11,3 +11,9 @@
 * ส่วนแสดงรายการรูป ให้เพิ่มปุ่ม สลับแสดงแบบ Grid หรือ แบบ List ได้
 * ในรูปแต่ละรูป จะต้องแสดง จำนวน Likes, Comments ด้วย
 * ให้นักศึกษาออกแบบความสวยงามตามความเหมาะสม
+
+## การตรวจงาน
+
+```
+$dryrun https://github.com/<yourname>/course-android-kmitl -p /lab/lab07/MyLazyInstagram
+```
