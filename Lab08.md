@@ -17,10 +17,11 @@
    - โดยกรอก Name=Prayoch และ Age=50 กดปุ่ม ADDED และกด GO TO LIST จะต้องเจอ Prayoch อายุ 50 ใน ListView ลำดับที่ 5
 
 **ทำการเพิ่มปุ่ม Clear list ให้หน้าแสดง List และสามารถ Clear list ได้**
-**ต้องสามารถ run test ใดก่อนก็ได้โดยไม่ผูกกันและจะต้องผ่านเสมอ เช่น เข้ามาและ run test Name=Prayoch และ Age=50 ก่อนก็จะต้องเขียว**
  
 ## การตรวจงาน
-
-```
-$dryrun https://github.com/<yourname>/course-android-kmitl -p /lab/lab08/Espresso
-```
+ ```
+  ต้องสามารถ run test ใดก่อนก็ได้โดยไม่ผูกกันและจะต้องผ่านเสมอ เช่น เข้ามาและ run test Name=Prayoch และ Age=50 ก่อนก็จะต้องเขียว
+ ```
+ ```
+  $dryrun https://github.com/<yourname>/course-android-kmitl -p /lab/lab08/Espresso
+ ```
