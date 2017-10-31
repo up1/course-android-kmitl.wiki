@@ -23,5 +23,6 @@
   ต้องสามารถ run test ใดก่อนก็ได้โดยไม่ผูกกันและจะต้องผ่านเสมอ เช่น เข้ามาและ run test Name=Prayoch และ Age=50 ก่อนก็จะต้องเขียว
  ```
  ```
+  $./gradlew connectedAndroidTest
   $dryrun https://github.com/<yourname>/course-android-kmitl -p /lab/lab08/Espresso
  ```
