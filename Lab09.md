@@ -10,8 +10,9 @@
 - ยอดคงเหลือ มากกว่า 50% ของรายรับทั้งหมด ให้ตัวอักษรแสดงยอดคงเหลือเป็นสีเขียว
 - ยอดคงเหลือ อยู่ในช่วง  25% - 50% ของรายรับทั้งหมด ให้ตัวอักษรแสดงยอดคงเหลือเป็นสีเหลือง
 - ยอดคงเหลือ น้อยกว่า 25% ของรายรับทั้งหมด ให้ตัวอักษรแสดงยอดคงเหลือเป็นสีแดง
-Acceptance test
-[](https://docs.google.com/spreadsheets/d/12zCfpMOdFN9UC5Xgc_kbWttxWKineZjIBoTO2XZ40FE/edit?usp=sharing]
+
+### Acceptance test
+[https://docs.google.com/spreadsheets/d/12zCfpMOdFN9UC5Xgc_kbWttxWKineZjIBoTO2XZ40FE/edit?usp=sharing]
 
 ### สามารถลบรายการได้
 ### สามารถแก้ไขรายการได้
