@@ -12,7 +12,7 @@
 - ยอดคงเหลือ น้อยกว่า 25% ของรายรับทั้งหมด ให้ตัวอักษรแสดงยอดคงเหลือเป็นสีแดง
 
 ### Acceptance test
-[https://docs.google.com/spreadsheets/d/12zCfpMOdFN9UC5Xgc_kbWttxWKineZjIBoTO2XZ40FE/edit?usp=sharing]
+[](https://docs.google.com/spreadsheets/d/12zCfpMOdFN9UC5Xgc_kbWttxWKineZjIBoTO2XZ40FE/edit?usp=sharing)
 
 ### สามารถลบรายการได้
 ### สามารถแก้ไขรายการได้
