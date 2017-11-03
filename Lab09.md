@@ -3,7 +3,7 @@
 กำหนดส่ง วันพฤหัสบดี ที่ 9 พฤศจิกายน 2560 ภายในเวลา 13:00
 
 ## สร้าง Android application สำหรับการบันทึกรายรับรายจ่าย โปรเจคมีชื่อว่า 'moneyflow'
-[](https://github.com/up1/course-android-kmitl/raw/master/slide/day09/New%20Wireframe%203.png)
+![](https://github.com/up1/course-android-kmitl/raw/master/slide/day09/New%20Wireframe%203.png)
 
 ### สีตัวอักษรที่แสดงยอดเงินคงเหลือจะเปลี่ยนไปตาม รายรับรวม กับ รายจ่ายรวม ตามกฏต่อไปนี้
 
