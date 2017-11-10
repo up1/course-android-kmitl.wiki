@@ -16,6 +16,8 @@ $git clone https://github.com/<yourname>/android-basic-testing
 $cd android-basic-testing
 $gradlew clean testDebugUnitTest
 $gradlew fullCoverageReport
+$gradlew assembleDebug
 $gradlew installDebug
-$adb shell monkey -p cc.somkiat.basicunittesting -v 100000
+$adb shell monkey -p cc.somkiat.basicunittesting -s 01418546 10000
+
 ```
