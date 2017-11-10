@@ -36,4 +36,4 @@ adb shell monkey -p your.package.name -s 01418546 10000
 | รายงานใน Wiki และ VDO     | 20      |
 
 # กำหนดส่ง
-ก่อนสอบ Final
+วันที่ 30 พฤศจิกายน
