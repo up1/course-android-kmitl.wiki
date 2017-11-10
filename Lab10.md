@@ -6,6 +6,8 @@
 * ทำการเขียน Unit test สำหรับการ validate ข้อมูลได้
 * ทำการทดสอบ Android app ผ่าน Monkey test ได้
 * จำนวนของ Code coverage เป็น 100%
+* จำนวน if statements น้อย ๆ
+* code สวยงาม เพิ่ม ลดและแก้ไขได้ง่าย
 
 ส่งภายในวันที่ 15 พฤศจิกายน
 
